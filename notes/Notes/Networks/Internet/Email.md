@@ -10,24 +10,24 @@ Which makes it immediately clear why email is so bad at being a group chat.
 
 ## Where Email Works
 
-For 1:1 conversations, email is pretty good. Similar to how me and my friend April sending letters to each other is pretty good. Lets assume April and I keep copies of the letters we send each other for future reference, and now all of the following holds up:
+For 1:1 conversations, email is pretty good. Similar to how me and my friend April sending letters to each other is pretty good. Let's assume April and I keep copies of the letters we send each other for future reference, and now all of the following holds up:
 
 - all participants know the full and consistent conversation history
 - we can read the conversation in chronological order and everything makes sense
 - I can send attachments like photos and we both have copies of them
 - we could start multiple conversations in parallel based on subject
 	- it has the potential to be confusing if we aren't strict about discussing specific subjects in specific threads
-- if April and I both send messages at the same time, its straightforward to figure out that both of our messages were written without the context of the other based on timestamps and content
+- if April and I both send messages at the same time, it's straightforward to figure out that both of our messages were written without the context of the other based on timestamps and content
 
 ## The Cracks Form
 
-Me and April are very happy with a 6 month long chain discussing Lego Star Wars The Complete Saga when I realise my friend Ben might have something to add. Email offers two ways to add Ben to the conversation, a) reply to the existing thread and add Ben as recipient or b) forward the latest message to Ben. Both of these have pros and cons but both lead to the same core problem. 
+Me and April are very happy with a 6 month long chain discussing Lego Star Wars The Complete Saga when I realise my friend Ben might have something to add. Email offers two ways to add Ben to the conversation, a) reply to the existing thread and add Ben as a recipient or b) forward the latest message to Ben. Both of these have pros and cons but both lead to the same core problem. 
 
 Neither option actually sends Ben 6 months of emails, both send Ben 1 email. But fear not, my email client of choice injects a quote of the message it is a reply to, and April's client does the same thing, so the message Ben gets will contain 6 months worth of nested quoted emails which he can read in reverse order to catch up to the conversation. This is an annoying format, but the bigger problem is that it's fragile.
 
-The quoted section is just a convention[^html] that every email client does it slightly differently. It's exposed in the email editor UI so I could alter the quoted text[^annotations][^link-substitution] while Ben would be none the wiser. If I deleted the quoted text in an email to April 3 weeks ago[^partial-quoting], April and I are unlikely to notice since we both have the original copies but that would break the nested quoting chain for all future emails and Ben would not see any messages before that deletion. He wouldn't even know there were any older than 3 weeks.
+The quoted section is just a convention[^html] that every email client does slightly differently. It's exposed in the email editor UI so I could alter the quoted text[^annotations][^link-substitution] while Ben would be none the wiser. If I deleted the quoted text in an email to April 3 weeks ago[^partial-quoting], April and I are unlikely to notice since we both have the original copies but that would break the nested quoting chain for all future emails and Ben would not see any messages before that deletion. He wouldn't even know there were any older than 3 weeks.
 
-This problem is more or less exactly the same problems you would run into on paper. April and I send letters for 6 months, I want to get Ben's thoughts so I need to send him a copy of every letter April and I have sent on the subject. I could alter the emails and Ben wouldn't know, or I could send him a subset of the chain and he wouldn't know. He just has to trust that I'm sharing everything he needs. The only difference is email clients add quotes automatically-ish, which automates me walking around my house finding all the letters in the thread and making photocopies.
+This problem is more or less exactly the same problem you would run into on paper. April and I send letters for 6 months, I want to get Ben's thoughts so I need to send him a copy of every letter April and I have sent on the subject. I could alter the emails and Ben wouldn't know, or I could send him a subset of the chain and he wouldn't know. He just has to trust that I'm sharing everything he needs. The only difference is email clients add quotes automatically-ish, which automates me walking around my house finding all the letters in the thread and making photocopies.
 
 Then Ben writes his reply, and sends a copy to me and to April, hopefully using the same subject line so we know it's related to our existing thread. We continue on, all future messages contain all 3 of us as recipients and we continue our discussion.
 
@@ -46,7 +46,7 @@ In a 1:1 conversation these aren't issues, and a 3 person chain is doable, but e
 
 ## It Breaks
 
-In professional settings, email chains get ridiculous. Even if your company does all of its internal communications through Slack et al., email is needed to talk to other organisations. In my work I often get forwarded an email thread that started 9 months ago, across 3 organisations with dozens participants, with broken quoting history, that later turns out to be 1 of the 4 threads on the project, each containing a different subset of recipients. The chance that I am missing context asymptotically approaches 100%.
+In professional settings, email chains get ridiculous. Even if your company does all of its internal communications through Slack et al., email is needed to talk to other organisations. In my work I often get forwarded an email thread that started 9 months ago, across 3 organisations with dozens of participants, with broken quoting history, that later turns out to be 1 of the 4 threads on the project, each containing a different subset of recipients. The chance that I am missing context asymptotically approaches 100%.
 
 Whenever this would happen I would tear my hair out trying to understand who said what to who and where. Have you ever tried to reconstruct the timeline of 2 parallel email chains you've been forwarded?[^timezones] I don't recommend it.
 
@@ -60,11 +60,11 @@ I thought there was some true understanding that I was missing. How can the whol
 
 But no. There is no system.[^well]
 
-## It's just paper
+## It's Just Paper
 
-Of course paper than can teleport doesn't work as a group chat. How could it! How could you expect it to. Anyone can address any piece of paper to anyone, anyone can quote or not quote the context, anyone can alter the context it contains. Imagine the diagram above but it was done with paper. Ensuring 28 people are all receiving the right context with sheets of paper would be immensely messy. It's actually insane that it works as well as it does.
+Of course paper that can teleport doesn't work as a group chat. How could it! How could you expect it to? Anyone can address any piece of paper to anyone, anyone can quote or not quote the context, anyone can alter the context it contains. Imagine the diagram above but it was done with paper. Ensuring 28 people are all receiving the right context with sheets of paper would be immensely messy. It's actually insane that it works as well as it does.
 
-The email ecosystem is a great example of *building the plane in midair*, where attachments are bolted on as inline text, CC is actually the same as TO[^bcc], forwarding is guaranteed to mangle whatever thread it contains, quoting is an informal convention[^html] which every client does differently. The mechanics of who is privy to what messages are just as complex and inscrutable to end users as the rest of the email ecosystem is to end users. It's just paper. It's just paper. It's just paper. 
+The email ecosystem is a great example of *building the plane in midair*, where attachments are bolted on as inline text, CC is actually the same as TO[^bcc], forwarding is guaranteed to mangle whatever thread it contains, quoting is an informal convention[^html] which every client does differently. The mechanics of who is privy to what messages are just as complex and inscrutable to end users as the rest of the email ecosystem is. It's just paper. It's just paper. It's just paper. 
 
 If you treat email like a group chat you will never be happy. [But I'm not going to let that stop me](https://github.com/zachpmanson/chainmail).
 
@@ -72,9 +72,9 @@ If you treat email like a group chat you will never be happy. [But I'm not going
 
 [^annotations]: Some people use this as a feature where they annotate the quote of email they are replying to. I hate this but it's common.
 [^partial-quoting]: Apple Mail makes this easy to do by highlighting text before you press reply. Given this has the potential to break downstream forwarding I think this is an anti-feature.
-[^timezones]: Email clients often don't include the timezone a quote is from, so sometimes it is actually impossible to determine the timeline of a conversation from the context you have
+[^timezones]: Email clients often don't include the timezone a quote is from, so sometimes it is actually impossible to determine the timeline of a conversation from the context you have.
 [^html]: It's formalised for plain text email but not for [[HTML]] email. HTML is too powerful for email. I would want GFM email, that's my dream amount of formatting. Nobody needs `div` in an email.
 [^bcc]: I don't even know how BCC works and I have no plans to.
-[^well]: There's 18 different systems that all might make sense if any one of them was the only system, but each mail client does it differently and the underlying quoting mechanism is so dodgy that it can't be trusted, so as an end users it's better to pretend there there is no system at all.
-[^references]: Email RFCs say that references header the way to detect whats in a thread, but Gmail apparently doesn't respect this and will make divergent subject lines show as different threads?
-[^link-substitution]: Some companies do link substitution where all external links are replaced with a link forwarding service which.... adds some security maybe? Or tracking? I've been on the receiving end of these but it's not been policy anywhere I have worked.
+[^well]: There are 18 different systems that all might make sense if any one of them was the only system, but each mail client does it differently and the underlying quoting mechanism is so dodgy that it can't be trusted, so as an end user it's better to pretend there is no system at all.
+[^references]: Email RFCs say that the References header is the way to detect what's in a thread, but Gmail apparently doesn't respect this and will make divergent subject lines show as different threads?
+[^link-substitution]: Some companies do link substitution where all external links are replaced with a link forwarding service which... adds some security maybe? Or tracking? I've been on the receiving end of these but it's not been policy anywhere I have worked.
