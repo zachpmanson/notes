@@ -14,6 +14,7 @@ subtitle: A comic strip by Randall Munroe.
 - [Dependency](https://xkcd.com/2347/)
 	- Dependency 2
 - [Fifteen Years](https://xkcd.com/3172/)
+- [Internet Friends](https://xkcd.com/3338/)
 ## Other Links
 
 - [How Random is xkcd?](https://hardmath123.github.io/xkcd-random.html)
